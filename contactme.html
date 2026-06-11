@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Me</title>
+
+<style>
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f3e5e1, #f8edeb);
+    color: #5c3a3a;
+}
+
+/* HEADER */
+.main-header {
+    background: #8b1e2d;
+    padding: 25px;
+    text-align: center;
+}
+
+.main-header h1 {
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #b23a48;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    display: block;
+    padding: 14px 20px;
+    color: #fff0f3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    background: #8b1e2d;
+}
+
+.navbar a.active {
+    background: #721623;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    margin: 40px 0 10px;
+    font-size: 28px;
+    color: #8b1e2d;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+/* CONTACT CONTAINER */
+.contact-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* CONTACT BOX */
+.contact-box {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(139, 30, 45, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.contact-box:hover {
+    transform: translateY(-5px);
+}
+
+/* ICON STYLE */
+.contact-box img.icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+}
+
+/* QR STYLE */
+.qr-image {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-top: 10px;
+    border-radius: 15px;
+    border: 3px solid #8b1e2d;
+}
+
+/* TEXT */
+.contact-box h3 {
+    color: #8b1e2d;
+    margin-bottom: 10px;
+}
+
+.contact-box a {
+    text-decoration: none;
+    color: #5c3a3a;
+    font-weight: bold;
+}
+
+.contact-box a:hover {
+    color: #8b1e2d;
+}
+
+/* FOOTER */
+.main-footer {
+    background: #8b1e2d;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+.main-footer p {
+    color: #fff0f3;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="main-header">
+    <h1>🐣 Malissa's Personal Website 🐣</h1>
+</header>
+
+<nav class="navbar">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutme.html">About Me</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="favorite.html">Favorite</a></li>
+        <li><a href="specialmemories.html">Special Memories</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contactme.html" class="active">Contact Me</a></li>
+    </ul>
+</nav>
+
+<div class="title">📩 Contact Me</div>
+
+<p class="subtitle">
+    Feel free to reach out to me anytime 💖
+</p>
+
+<div class="contact-container">
+
+    <!-- INSTAGRAM -->
+    <div class="contact-box">
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram">
+        <h3>Instagram</h3>
+        <a href="https://instagram.com/msyyvy" target="_blank">@msyyvy</a>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="contact-box">
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email">
+        <h3>Email</h3>
+        <a href="mailto:malissaasyira@gmail.com">malissaasyira@gmail.com</a>
+    </div>
+
+    <!-- TELEGRAM WITH QR -->
+    <div class="contact-box">
+        <h3>Telegram</h3>
+        <p>Scan my QR to contact me 📱</p>
+        <img src="image/telegramqr.jpeg" alt="Telegram QR" class="qr-image">
+    </div>
+
+    <!-- WHATSAPP -->
+    <div class="contact-box">
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+        <h3>WhatsApp</h3>
+        <a href="https://wa.me/60136251196" target="_blank">Chat with me</a>
+    </div>
+
+</div>
+
+<footer class="main-footer">
+    <p>&copy; 2026 @malissaasyira.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Favorite - Malissa</title>
+
+<style>
+
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f3e5e1, #f8edeb);
+    color: #5c3a3a;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.main-header {
+    background: #8b1e2d;
+    padding: 25px;
+    text-align: center;
+}
+
+.main-header h1 {
+    color: white;
+}
+
+/* NAVIGATION */
+.navbar {
+    background: #b23a48;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    display: block;
+    padding: 14px 20px;
+    color: #fff0f3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    background: #8b1e2d;
+}
+
+.navbar a.active {
+    background: #721623;
+}
+
+/* SECTION TITLE */
+.section-title {
+    text-align: center;
+    margin: 50px 0 20px;
+    font-size: 28px;
+    color: #8b1e2d;
+}
+
+/* GRID */
+.grid-5, .grid-3 {
+    display: grid;
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+.grid-5 {
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+/* CARD */
+.card {
+    background: #fff8f6;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(139, 30, 45, 0.15);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card p {
+    padding: 10px;
+    font-size: 14px;
+}
+
+/* MUSIC LINKS */
+.music-links {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.music-links a {
+    background: #fff8f6;
+    padding: 14px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #8b1e2d;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(139,30,45,0.1);
+}
+
+.music-links a:hover {
+    background: #f3e5e1;
+}
+
+/* FOOTER */
+.main-footer {
+    background: #8b1e2d;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+.main-footer p {
+    color: #fff0f3;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .grid-5 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-3 {
+        grid-template-columns: 1fr;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="main-header">
+    <h1>💖 My Favorites 💖</h1>
+</header>
+
+<nav class="navbar">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutme.html">About Me</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="favorite.html" class="active">Favorite</a></li>
+        <li><a href="specialmemories.html">Special Memories</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contactme.html">Contact Me</a></li>
+    </ul>
+</nav>
+
+<!-- FAVORITE PEOPLE -->
+<h2 class="section-title">👤 Favorite People</h2>
+
+<div class="grid-5">
+
+    <div class="card">
+        <img src="image/familypic.jpeg">
+        <p>My Family</p>
+    </div>
+
+    <div class="card">
+        <img src="image/roomatespic.jpeg">
+        <p>My Roomates</p>
+    </div>
+
+    <div class="card">
+        <img src="image/friendpic.jpeg">
+        <p>My Friends</p>
+    </div>
+
+    <div class="card">
+        <img src="image/classmatespic.jpeg">
+        <p>My Classmates</p>
+    </div>
+
+    <div class="card">
+        <img src="image/catpic.jpeg">
+        <p>My Cat</p>
+    </div>
+
+</div>
+
+<!-- FAVORITE MOVIES -->
+<h2 class="section-title">🎬 Favorite Movies / Dramas</h2>
+
+<div class="grid-3">
+
+    <div class="card">
+        <img src="image/movie1.jpg">
+        <p><b>STRANGER THINGS</b><br>
+        I like it because it is mysterious, exciting, and very engaging.</p>
+    </div>
+
+    <div class="card">
+        <img src="image/movie2.jpg">
+        <p><b>STRONG WOMAN DO BONG SOON</b><br>
+        Funny, romantic, and has a strong female lead.</p>
+    </div>
+
+    <div class="card">
+        <img src="image/movie3.jpg">
+        <p><b>XO, Kitty</b><br>
+        Fun, romantic, and full of emotional moments.</p>
+    </div>
+
+</div>
+
+<!-- FAVORITE MUSIC -->
+<h2 class="section-title">🎵 Favorite Music</h2>
+
+<div class="music-links">
+
+    <a href="https://youtu.be/MJZ-HAJDONw?si=gb41vh0CZveRO4pE" target="_blank">🎧 Say It - Tory Lanez</a>
+    <a href="https://youtu.be/agneRtEe-t8?si=YTKuaALV-C9__tGX" target="_blank">🎧 Bye (altere) - Ariana Grande</a>
+    <a href="https://youtu.be/VGwtSYeWnF4?si=rGZBFTJVgKdEVkrE" target="_blank">🎧 Loveeeee Song - Rihanna</a>
+    <a href="https://youtu.be/Uk1hv6h7O1Y?si=zNuQkZ-uhvV69cmf" target="_blank">🎧 Beautiful - Bazzi</a>
+    <a href="https://youtu.be/mvHNk1IBCv4?si=tRXITUBwYIt6ZZrC" target="_blank">🎧 Lovers - Anna of The North</a>
+
+</div>
+
+<footer class="main-footer">
+    <p>&copy; 2026 @malissaasyira</p>
+</footer>
+
+</body>
+</html>

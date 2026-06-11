@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malissa's Website</title>
+
+<style>
+
+/* RESET & BASE STYLES */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f3e5e1, #f8edeb);
+    color: #5c3a3a;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.main-header {
+    background: #8b1e2d;
+    padding: 25px;
+    text-align: center;
+}
+
+.main-header h1 {
+    color: white;
+    font-size: 2rem;
+}
+
+/* NAVIGATION */
+.navbar {
+    background: #b23a48;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar li {
+    margin: 0;
+}
+
+.navbar a {
+    display: block;
+    padding: 14px 20px;
+    color: #fff0f3;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.navbar a:hover {
+    background: #8b1e2d;
+    color: #ffffff;
+}
+
+.navbar a.active {
+    background: #721623;
+    color: #ffffff;
+}
+
+/* MAIN CARD */
+.main-card {
+    max-width: 1100px;
+    margin: 60px auto 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 50px;
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(139, 30, 45, 0.2);
+    gap: 40px;
+}
+
+/* PROFILE IMAGE */
+.profile-image-container {
+    flex: 1;
+    text-align: center;
+}
+
+.profile-img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 30px;
+    border: 8px solid #8b1e2d;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* PROFILE TEXT */
+.profile-text {
+    flex: 1.2;
+}
+
+.profile-text h2 {
+    color: #8b1e2d;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.profile-text p {
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+/* FEATURE SECTION */
+.features-container {
+    max-width: 1100px;
+    margin: 0 auto 60px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.feature-box {
+    flex: 1;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(139, 30, 45, 0.15);
+}
+
+.primary-box {
+    background: #fff8f6;
+}
+
+.secondary-box {
+    background: #ffffff;
+}
+
+.feature-box h3 {
+    color: #8b1e2d;
+    margin-bottom: 12px;
+}
+
+.feature-box p {
+    margin-bottom: 8px;
+}
+
+/* FOOTER */
+.main-footer {
+    background: #8b1e2d;
+    text-align: center;
+    padding: 18px;
+}
+
+.main-footer p {
+    color: #fff0f3;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .main-card,
+    .features-container {
+        flex-direction: column;
+        margin: 20px;
+        padding: 25px;
+    }
+
+    .profile-img {
+        width: 200px;
+        height: 200px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="main-header">
+    <h1>🐣 Malissa's Personal Website 🐣</h1>
+</header>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+    <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="aboutme.html">About Me</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="favorite.html">Favorite</a></li>
+        <li><a href="specialmemories.html">Special Memories</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contactme.html">Contact Me</a></li>
+    </ul>
+</nav>
+
+<!-- MAIN CARD -->
+<main class="main-card">
+
+    <div class="profile-image-container">
+        <img src="image/profile.jpeg" alt="Malissa Asyira" class="profile-img">
+    </div>
+
+    <div class="profile-text">
+        <h2>Hello, I'm Malissa Asyira ✨</h2>
+        <p>Welcome to my personal website. This website is all about me, feel free to explore!</p>
+        <p>I am an Information Management student at UiTM who enjoys learning, designing creative content, and capturing meaningful memories in life.</p>
+    </div>
+
+</main>
+
+<!-- FEATURES -->
+<section class="features-container">
+
+    <div class="feature-box primary-box">
+        <h3>📚 Student Life</h3>
+        <p>Dedicated UiTM student in Information Management.</p>
+    </div>
+
+    <div class="feature-box secondary-box">
+        <h3>💡 My Passion</h3>
+        <p>📚 Always learning, always improving.</p>
+        <p>🔥 Dream big, work hard, stay humble.</p>
+        <p>💻 Creating, learning, and growing with passion.</p>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="main-footer">
+    <p>&copy; 2026 @malissaasyira</p>
+</footer>
+
+</body>
+</html>

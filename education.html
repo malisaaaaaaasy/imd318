@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education - Malissa</title>
+
+<style>
+
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f3e5e1, #f8edeb);
+    color: #5c3a3a;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.main-header {
+    background: #8b1e2d;
+    padding: 25px;
+    text-align: center;
+}
+
+.main-header h1 {
+    color: white;
+}
+
+/* NAVIGATION */
+.navbar {
+    background: #b23a48;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar li {
+    margin: 0;
+}
+
+.navbar a {
+    display: block;
+    padding: 14px 20px;
+    color: #fff0f3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    background: #8b1e2d;
+}
+
+.navbar a.active {
+    background: #721623;
+}
+
+/* EDUCATION SECTION */
+.education-container {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 40px;
+}
+
+.education-title {
+    text-align: center;
+    font-size: 32px;
+    color: #8b1e2d;
+    margin-bottom: 50px;
+}
+
+/* TIMELINE */
+.timeline {
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    width: 4px;
+    height: 100%;
+    background: #b23a48;
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    width: 50%;
+    padding: 20px 40px;
+    position: relative;
+}
+
+.timeline-item.left {
+    left: 0;
+    text-align: right;
+}
+
+.timeline-item.right {
+    left: 50%;
+}
+
+.timeline-content {
+    background: #fff8f6;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(139, 30, 45, 0.15);
+}
+
+.timeline-content h3 {
+    margin-bottom: 10px;
+}
+
+/* SCHOOL LOGO */
+.school-logo {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    padding: 12px;
+    background: #ffffff;
+    border: 4px solid #8b1e2d;
+    border-radius: 20px;
+    box-shadow: 0 8px 18px rgba(139, 30, 45, 0.2);
+}
+
+/* LINK STYLE */
+.education-link {
+    text-decoration: none;
+    color: #8b1e2d;
+    font-weight: bold;
+}
+
+.education-link:hover {
+    text-decoration: underline;
+}
+
+/* DOT */
+.timeline-item::after {
+    content: "";
+    position: absolute;
+    top: 50px;
+    width: 20px;
+    height: 20px;
+    background: #8b1e2d;
+    border-radius: 50%;
+    border: 4px solid #f8edeb;
+}
+
+.timeline-item.left::after {
+    right: -10px;
+}
+
+.timeline-item.right::after {
+    left: -10px;
+}
+
+/* FOOTER */
+.main-footer {
+    background: #8b1e2d;
+    text-align: center;
+    padding: 18px;
+}
+
+.main-footer p {
+    color: #fff0f3;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .timeline::before {
+        left: 8px;
+    }
+
+    .timeline-item {
+        width: 100%;
+        padding-left: 40px;
+        padding-right: 20px;
+        margin-bottom: 30px;
+        left: 0 !important;
+        text-align: left !important;
+    }
+
+    .timeline-item::after {
+        left: 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="main-header">
+    <h1>🎓 Malissa's Education Journey 🎓</h1>
+</header>
+
+<nav class="navbar">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutme.html">About Me</a></li>
+        <li><a href="education.html" class="active">Education</a></li>
+        <li><a href="favorite.html">Favorite</a></li>
+        <li><a href="specialmemories.html">Special Memories</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contactme.html">Contact Me</a></li>
+    </ul>
+</nav>
+
+<main class="education-container">
+    <h2 class="education-title">📚 My Academic Timeline</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item left">
+            <div class="timeline-content">
+                <img src="image/uitmlogo.png" class="school-logo">
+                <h3>
+                    <a href="https://www.uitm.edu.my" target="_blank" class="education-link">
+                        Universiti Teknologi MARA (UiTM)
+                    </a>
+                </h3>
+                <p><strong>Diploma in Information Management</strong></p>
+                <p>2023 - Present</p>
+                <p>Focused on digital information systems and data organization.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item right">
+            <div class="timeline-content">
+                <img src="image/smklogo.jpg" class="school-logo">
+                <h3>
+                    <a href="#" class="education-link">
+                        SMK Tasek Damai
+                    </a>
+                </h3>
+                <p><strong>Sijil Pelajaran Malaysia (SPM)</strong></p>
+                <p>2018 - 2022</p>
+                <p>Active in academic and co-curricular activities.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item left">
+            <div class="timeline-content">
+                <img src="image/sklogo.jpg" class="school-logo">
+                <h3>
+                    <a href="#" class="education-link">
+                        SK Tasek Damai, Ipoh Perak
+                    </a>
+                </h3>
+                <p><strong>UPSR</strong></p>
+                <p>2012 - 2017</p>
+                <p>Built strong academic foundation and discipline.</p>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<footer class="main-footer">
+    <p>&copy; 2026 @malissaasyira</p>
+</footer>
+
+</body>
+</html>

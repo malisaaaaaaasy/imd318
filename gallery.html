@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery</title>
+
+<style>
+
+/* RESET */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f3e5e1, #f8edeb);
+    color: #5c3a3a;
+}
+
+/* HEADER */
+.main-header {
+    background: #8b1e2d;
+    padding: 25px;
+    text-align: center;
+}
+
+.main-header h1 {
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #b23a48;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    display: block;
+    padding: 14px 20px;
+    color: #fff0f3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    background: #8b1e2d;
+}
+
+.navbar a.active {
+    background: #721623;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    margin: 40px 0 10px;
+    font-size: 28px;
+    color: #8b1e2d;
+}
+
+/* SUBTITLE */
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+/* SCROLL ROW */
+.scroll-row {
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+    padding: 20px;
+    margin: 0 40px 40px 40px;
+    scroll-behavior: smooth;
+}
+
+/* Hide scrollbar (optional aesthetic) */
+.scroll-row::-webkit-scrollbar {
+    height: 8px;
+}
+
+.scroll-row::-webkit-scrollbar-thumb {
+    background: #b23a48;
+    border-radius: 10px;
+}
+
+/* IMAGE BOX */
+.gallery-item {
+    min-width: 250px;
+    height: 250px;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    background: white;
+    box-shadow: 0 10px 25px rgba(139, 30, 45, 0.15);
+    flex-shrink: 0;
+}
+
+/* IMAGE */
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+/* HOVER ZOOM */
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* TEXT OVERLAY */
+.gallery-text {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(139, 30, 45, 0.7);
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    opacity: 0;
+    transition: 0.3s ease;
+}
+
+.gallery-item:hover .gallery-text {
+    opacity: 1;
+}
+
+/* FOOTER */
+.main-footer {
+    background: #8b1e2d;
+    text-align: center;
+    padding: 18px;
+}
+
+.main-footer p {
+    color: #fff0f3;
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="main-header">
+    <h1>🐣 Malissa's Personal Website 🐣</h1>
+</header>
+
+<nav class="navbar">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutme.html">About Me</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="favorite.html">Favorite</a></li>
+        <li><a href="specialmemories.html">Special Memories</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contactme.html">Contact Me</a></li>
+    </ul>
+</nav>
+
+<div class="title">✨ My Gallery ✨</div>
+
+<p class="subtitle">
+    Just some pictures I like on my gallery 📸✨
+</p>
+
+<!-- ROW 1 -->
+<div class="scroll-row">
+
+    <div class="gallery-item">
+        <img src="image/gallery1.jpeg">
+        <div class="gallery-text">University Life 📚</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="image/gallery2.jpeg">
+        <div class="gallery-text">Friends 💖</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="image/gallery3.jpeg">
+        <div class="gallery-text">Friends 💖</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="image/gallery4.jpeg">
+        <div class="gallery-text">Friends 💖</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="image/gallery5.jpeg">
+        <div class="gallery-text">Friends 💖</div>
+    </div>
+
+</div>
+
+<!-- ROW 2 -->
+<div class="scroll-row">
+
+    <div class="gallery-item">
+        <img src="image/gallery7.jpeg">
+        <div class="gallery-text">Random Pictures 😊</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="image/gallery8.jpeg">
+        <div class="gallery-text">Random Pictures 😊</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="image/gallery6.jpeg">
+        <div class="gallery-text">Random Pictures 😊</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="image/gallery9.jpeg">
+        <div class="gallery-text">Random Pictures 😊</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="image/gallery11.jpeg">
+        <div class="gallery-text">Random Pictures 😊</div>
+    </div>
+
+</div>
+
+<footer class="main-footer">
+    <p>&copy; 2026 @malissaasyira.</p>
+</footer>
+
+</body>
+</html>

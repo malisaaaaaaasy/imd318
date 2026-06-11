@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Memories</title>
+
+<style>
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #f3e5e1, #f8edeb);
+    color: #5c3a3a;
+}
+
+/* HEADER */
+.main-header {
+    background: #8b1e2d;
+    padding: 25px;
+    text-align: center;
+}
+
+.main-header h1 {
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #b23a48;
+    position: sticky;
+    top: 0;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    display: block;
+    padding: 14px 20px;
+    color: #fff0f3;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    background: #8b1e2d;
+}
+
+/* TITLE */
+.title {
+    text-align: center;
+    margin: 40px 0 20px;
+    font-size: 28px;
+    color: #8b1e2d;
+}
+
+/* CONTAINER */
+.memory-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* ROW */
+.memory-row {
+    display: flex;
+    gap: 20px;
+}
+
+/* CARD */
+.memory-card {
+    flex: 1;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(139, 30, 45, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.memory-card:hover {
+    transform: translateY(-5px);
+}
+
+/* IMAGE BASIC FRAME (like index style) */
+.memory-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 6px solid #8b1e2d;
+}
+
+/* CONTENT */
+.memory-content {
+    padding: 20px;
+}
+
+.memory-content p {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+/* CLICKABLE TITLE (LOCATION LINK) */
+.memory-title {
+    color: #8b1e2d;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.memory-title:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+.main-footer {
+    background: #8b1e2d;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+.main-footer p {
+    color: #fff0f3;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .memory-row {
+        flex-direction: column;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="main-header">
+    <h1>🐣 Malissa's Personal Website 🐣</h1>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="aboutme.html">About Me</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="favorite.html">Favorite</a></li>
+        <li><a href="specialmemories.html" class="active">Special Memories</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contactme.html">Contact Me</a></li>
+    </ul>
+</nav>
+
+<!-- TITLE -->
+<div class="title">✨ My Special Memories ✨🔊 Volume up! 🎶</div>
+
+<!-- 🎵 HIDDEN SONG -->
+<audio autoplay loop hidden>
+    <source src="audio/memoryaudio.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MEMORY SECTION -->
+<div class="memory-container">
+
+    <!-- ROW 1 -->
+    <div class="memory-row">
+
+        <div class="memory-card">
+            <img src="image/memory1.jpeg" alt="Memory 1">
+            <div class="memory-content">
+
+                <a class="memory-title"
+                   href="https://aiu.edu.my/"
+                   target="_blank">
+                   📍AlBukhary International Univeristy
+                </a>
+
+                <p>This was my first educational trip with my classmates since we started studying together at UiTM. The trip was very enjoyable and memorable. I had the opportunity to visit a university where most of the students are international students. The university campus was also very beautiful and provided a great learning environment.</p>
+            </div>
+        </div>
+
+        <div class="memory-card">
+            <img src="image/memory2.jpeg" alt="Memory 2">
+            <div class="memory-content">
+
+                <a class="memory-title"
+                   href="https://sunwaylostworldoftambun.com/"
+                   target="_blank">
+                   📍Lost World of Tambun
+                </a>
+
+                <p>This was a trip with my friends to Lost World of Tambun in Ipoh, Perak. It was a very fun and exciting experience. We participated in many enjoyable activities and spent a great time together. The trip created wonderful memories that I will always cherish and remember. 😊</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="memory-row">
+
+        <div class="memory-card">
+            <img src="image/memory3.jpeg" alt="Memory 3">
+            <div class="memory-content">
+
+                <a class="memory-title"
+                   href="https://mypenang.gov.my/culture-heritage/directory/433/?lg=en"
+                   target="_blank">
+                   📍 Komtar
+                </a>
+
+                <p>During the 2026 New Year celebration, my roommate and I traveled to Pulau Penang on a motorcycle to celebrate the New Year. It was a very exciting and memorable experience. We visited several interesting places around Penang and enjoyed exploring the city together. We were also amazed by the beauty of Penang at night, with its stunning lights and lively atmosphere. It was a wonderful trip that created unforgettable memories for us. ✨🏍️🌃</p>
+            </div>
+        </div>
+
+        <div class="memory-card">
+            <img src="image/memory4.jpeg" alt="Memory 4">
+            <div class="memory-content">
+
+                <a class="memory-title"
+                   href="https://www.forestry.gov.my/my/kedah/taman-eko-rimba-seri-perigi"
+                   target="_blank">
+                   📍Sri Perigi
+                </a>
+
+                <p>This was my first hiking experience. It was a fun and exciting adventure that allowed me to challenge myself and enjoy nature. I hiked all the way to a beautiful waterfall and was rewarded with breathtaking views from the top of the mountain. The stunning scenery and fresh air made the experience even more memorable. It was an unforgettable journey that gave me wonderful memories and a greater appreciation for nature. 🌿⛰️💧✨</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="main-footer">
+    <p>&copy; 2026 @malissaasyira</p>
+</footer>
+
+</body>
+</html>🎧 
